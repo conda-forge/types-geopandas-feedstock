@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.2.1.20261216"
+  version: "1.2.1.20261223"
 
 package:
   name: types-geopandas
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-geopandas/types_geopandas-${{ version }}.tar.gz
-  sha256: d5ccdcb8ff82765d67a756791be7f40f9ecbbdc2fb53c353c35abaf600b2b23d
+  sha256: 840b09279530a46217cbd754a1929489850d67d3613e0f5e91ca7c59a44bb2b6
 
 build:
   number: 0
